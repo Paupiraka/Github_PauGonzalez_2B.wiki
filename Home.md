@@ -2,8 +2,8 @@
 
 Monsters by element:
 
--FIRE
--WATER
--THUNDER
--ICE
--DRAGON
+- FIRE
+- WATER
+- THUNDER
+- ICE
+- DRAGON
