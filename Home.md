@@ -2,7 +2,7 @@
 
 Monsters by element:
 
-- FIRE
+- [FIRE](https://github.com/Paupiraka/Github_PauGonzalez_2B/wiki/FIRE)
 - WATER
 - THUNDER
 - ICE
