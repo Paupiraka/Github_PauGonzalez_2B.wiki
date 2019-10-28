@@ -1,4 +1,4 @@
 ##MONSTERS WITH FIRE ELEMENT
 
-- ASDADADAS
-![]()
+- RATHALOS
+![](./Images/Rathalos-2.png)
