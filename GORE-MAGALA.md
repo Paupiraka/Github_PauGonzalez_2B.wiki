@@ -13,3 +13,5 @@ Gore Magala is unlike anything the Guild has ever seen before. In light of the d
 The Gore Magala's known habitats in the Old World are the Forest and Hills, Ancestral Steppe, Primal Forest, Heaven's Mount, Sanctuary, Jurassic Frontier, Everwood, Ruined Ridge and have even been seen flying in the Great Sea.
 
 
+[Return Dragon](DRAGON)
+
