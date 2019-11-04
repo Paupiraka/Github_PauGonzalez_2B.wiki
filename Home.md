@@ -1,6 +1,8 @@
-## Monster hunter monster wiki
+# Monster hunter monster wiki
 
-Monsters by element:
+![](https://github.com/Paupiraka/Github_PauGonzalez_2B/blob/master/Images/174-1744911_monster-hunter-logo-png-transparent-png.png)
+
+## Monsters by element:
 
 - [FIRE](https://github.com/Paupiraka/Github_PauGonzalez_2B/wiki/FIRE)
 - [WATER](https://github.com/Paupiraka/Github_PauGonzalez_2B/wiki/WATER)
