@@ -1,6 +1,6 @@
 # LAGIACRUS ECOLOGY
 
-| TAXONIMY      | RATHALOS      | 
+| TAXONIMY      | LAGIACRUS | 
 | ------------- |:-------------:| 
 | Order         | Leviathan| 
 | Suborder      | Sea Wyvern   |   
