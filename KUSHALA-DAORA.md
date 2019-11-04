@@ -1,6 +1,6 @@
 # KUSHALA DAORA ECOLOGY
 
-| TAXONIMY      | RATHALOS      | 
+| TAXONIMY      | KUSHALA DAORA| 
 | ------------- |:-------------:| 
 | Order         | Elder Dragon| 
 | Suborder      | Steel Dragon  |   
