@@ -15,3 +15,6 @@ Zinogre's preferred habitat is the Sacred Pinnacle and Misty Peaks forests and w
 Zinogre has also been spotted in the Val Habar region and in the Siki Country located within the Old World. Here they are seen inhabiting the Heaven's Mount, Primal Forest, Sanctuary, Forest and Hills, Great Forest, Frozen Seaway, Jurassic Frontier, Jungle, Everwood and Ruined Ridge .
 
 Zinogre has recently begun appearing in the Coral Highlands, Ancient Forest, and Guiding Lands of the continental new world.
+
+
+[Return Thunder](THUNDER)
