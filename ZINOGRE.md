@@ -1,6 +1,6 @@
 # ZINOGRE ECOLOGY
 
-| TAXONIMY      | RATHALOS      | 
+| TAXONIMY      | ZINOGRE | 
 | ------------- |:-------------:| 
 | Order         | Saurischia| 
 | Suborder      | Four Legged   |   
