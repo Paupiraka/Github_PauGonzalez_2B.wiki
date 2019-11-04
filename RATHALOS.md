@@ -13,3 +13,5 @@ One of the most recognized monsters, Rathalos are a part of the Flying Wyvern cl
 ## Habitat Range
 Rathalos of the Old World inhabit areas such as the Forest and Hills, Tower, Gorge, Old Swamp, both Volcanoes, Highland, Ancestral Steppe, Heaven's Mount, Volcanic Hollow, Tower, Ruined Ridge, and Misty Peaks. Rathalos of the New World inhabit the Ancient Forest.
 
+[Return Home](Home)
+
