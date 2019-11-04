@@ -1,5 +1,5 @@
 ## MONSTERS WITH THUNDER ELEMENT
-- Zinogre
+- ZINOGRE
 
 ![](https://github.com/Paupiraka/Github_PauGonzalez_2B/blob/master/Images/MHP3-Render_Zinogre_001.png)
 
