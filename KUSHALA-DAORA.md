@@ -1,4 +1,4 @@
-## KUSHALA DAORA ECOLOGY
+# KUSHALA DAORA ECOLOGY
 
 | TAXONIMY      | RATHALOS      | 
 | ------------- |:-------------:| 
